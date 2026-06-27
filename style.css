@@ -1356,7 +1356,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 }
 
 @media (max-width: 48em) {      /* 768px */
-  .nav__links, .btn--nav { display: none; }
+  .nav__links, .btn--nav, .btn--star { display: none; }
   .nav__burger { display: flex; }
   .hero__headline { font-size: clamp(4rem, 18vw, 7rem); }
   .hero__scroll-hint { display: none; }
