@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life_line_fitness — Train Hard. No Excuses.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+<body>
+
+  <!-- ─── PAGE LOADER ──────────────────────────────────── -->
+  <div class="loader" id="pageLoader">
+    <div class="loader__inner">
+      <div class="loader__logo">Life<span>Line</span></div>
+      <div class="loader__bar">
+        <div class="loader__fill"></div>
+      </div>
+      <p class="loader__text">Getting things ready…</p>
+    </div>
+  </div>
+  <!-- ─── NAV ─────────────────────────────────────────── -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">Life<span>Line</span></a>
+    <ul class="nav__links">
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#membership" class="btn btn--star">
+      <strong>JOIN FOR FREE</strong>
+      <div class="star-container">
+        <div class="star-stars"></div>
+      </div>
+      <div class="star-glow">
+        <div class="star-circle"></div>
+        <div class="star-circle"></div>
+      </div>
+    </a>
+    <button class="nav__burger" id="burger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="nav__mobile" id="mobileMenu">
+    <ul>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#membership" class="btn btn--star">
+      <strong>JOIN FOR FREE</strong>
+      <div class="star-container">
+        <div class="star-stars"></div>
+      </div>
+      <div class="star-glow">
+        <div class="star-circle"></div>
+        <div class="star-circle"></div>
+      </div>
+    </a>
+  </div>
+
+  <!-- ─── HERO ─────────────────────────────────────────── -->
+  <section class="hero" id="hero">
+    <!-- WebGL rays canvas will be injected here by JS -->
+    <div class="hero__rays" id="heroRays"></div>
+
+    <div class="hero__body">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Est. 2019 · Downtown</p>
+      <h1 class="hero__headline">
+        YOUR BODY<br />
+        IS THE<br />
+        <span class="hero__highlight">GYM.</span>
+      </h1>
+      <p class="hero__sub">
+        Sweat Box is where athletes are forged — not found.<br />
+        Raw training. Real results. Zero fluff.
+      </p>
+      <div class="hero__cta">
+        <a href="#membership" class="btn btn--primary">Start Training</a>
+        <a href="#programs" class="btn btn--ghost">See Programs</a>
+      </div>
+      </div>
+
+    <div class="hero__phone-card">
+      <div class="hero__phone-loader" id="phoneLoader">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <video
+        class="hero__phone-video"
+        src="https://res.cloudinary.com/dhoymhers/video/upload/v1782572536/life_line_fitness_nycsbc.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+        id="phoneVideo"
+      ></video>
+    </div>
+    </div>
+
+    <div class="hero__stats">
+      <div class="hero__stat">
+        <span class="stat__number">1,200<sup>+</sup></span>
+        <span class="stat__label">Active Members</span>
+      </div>
+      <div class="hero__stat">
+        <span class="stat__number">18</span>
+        <span class="stat__label">Elite Trainers</span>
+      </div>
+      <div class="hero__stat">
+        <span class="stat__number">5AM</span>
+        <span class="stat__label">First Class Daily</span>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE ──────────────────────────────────────── -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>STRENGTH</span><span class="dot">·</span>
+      <span>CARDIO</span><span class="dot">·</span>
+      <span>HIIT</span><span class="dot">·</span>
+      <span>BOXING</span><span class="dot">·</span>
+      <span>YOGA</span><span class="dot">·</span>
+      <span>CYCLING</span><span class="dot">·</span>
+      <span>CROSSFIT</span><span class="dot">·</span>
+      <span>STRENGTH</span><span class="dot">·</span>
+      <span>CARDIO</span><span class="dot">·</span>
+      <span>HIIT</span><span class="dot">·</span>
+      <span>BOXING</span><span class="dot">·</span>
+      <span>YOGA</span><span class="dot">·</span>
+      <span>CYCLING</span><span class="dot">·</span>
+      <span>CROSSFIT</span><span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- ─── PROGRAMS ─────────────────────────────────────── -->
+  <section class="section programs" id="programs">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">What We Offer</p>
+        <h2 class="section__title">PROGRAMS</h2>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card program-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__icon">🥊</div>
+                    <h3 class="program-card__name">Boxing</h3>
+                    <p class="program-card__desc">
+                        Learn to hit hard and move fast. Technique-first classes for all levels, from southpaw beginners to ring veterans.
+                    </p>
+                </div>
+                <div class="card-back">
+                    <ul class="program-card__meta">
+                        <li>Mon / Wed / Fri</li>
+                        <li>6AM · 12PM · 7PM</li>
+                        <li>All levels welcome</li>
+                    </ul>
+                    <a href="#membership" class="btn btn--card">Book Class</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card program-card program-card--featured">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__badge">Most Popular</div>
+                    <div class="program-card__icon">🔥</div>
+                    <h3 class="program-card__name">HIIT</h3>
+                    <p class="program-card__desc">
+                        45 minutes. Maximum output. Our signature high-intensity intervals are designed to torch calories long after you leave.</p>
+                    </div>
+                    <div class="card-back">
+                        <ul class="program-card__meta">
+                            <li>Daily</li>
+                            <li>5AM · 7AM · 6PM</li>
+                            <li>Intermediate+</li>
+                        </ul>
+                        <a href="#membership" class="btn btn--primary">Book Class</a>
+                    </div>
+                </div>
+            </div>
+
+        <div class="card program-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__icon">🏋️</div>
+                    <h3 class="program-card__name">Strength</h3>
+                    <p class="program-card__desc">
+                        Barbell-focused, coach-led sessions. Build a foundation of raw strength through progressive overload that actually works.
+                    </p>
+                </div>
+                <div class="card-back">
+                    <ul class="program-card__meta">
+                        <li>Tue / Thu / Sat</li>
+                        <li>7AM · 1PM · 5PM</li>
+                        <li>Beginner-friendly</li>
+                    </ul>
+                    <a href="#membership" class="btn btn--card">Book Class</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card program-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__icon">🚴</div>
+                    <h3 class="program-card__name">Cycling</h3>
+                    <p class="program-card__desc">
+                        Dark room, loud music, full send. Our spin sessions are as much a mental reset as a physical one.
+                    </p>
+                </div>
+                <div class="card-back">
+                    <ul class="program-card__meta">
+                        <li>Mon / Wed / Sat</li>
+                        <li>6AM · 8AM · 7PM</li>
+                        <li>All levels</li>
+                    </ul>
+                    <a href="#membership" class="btn btn--card">Book Class</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card program-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__icon">🧘</div>
+                    <h3 class="program-card__name">Recovery Yoga</h3>
+                    <p class="program-card__desc">
+                        Train hard, recover harder. This is not gentle yoga — it's mobility work built for athletes who don't know when to stop.
+                    </p>
+                </div>
+                <div class="card-back">
+                    <ul class="program-card__meta">
+                        <li>Sun · Wed</li>
+                        <li>9AM · 7PM</li>
+                        <li>All levels</li>
+                    </ul>
+                    <a href="#membership" class="btn btn--card">Book Class</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card program-card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <div class="program-card__icon">⚡</div>
+                    <h3 class="program-card__name">CrossFit</h3>
+                    <p class="program-card__desc">
+                        Functional movement at full intensity. Our WODs are programmed to make you better at everything — inside and outside the box.
+                    </p>
+                </div>
+                <div class="card-back">
+                    <ul class="program-card__meta">
+                        <li>Daily</li>
+                        <li>6AM · 12PM · 6PM</li>
+                        <li>Intermediate+</li>
+                    </ul>
+                    <a href="#membership" class="btn btn--card">Book Class</a>
+                </div>
+            </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY SWEAT BOX ────────────────────────────────── -->
+  <section class="section why">
+    <div class="container why__inner">
+      <div class="why__text">
+        <p class="section__eyebrow">Why Us</p>
+        <h2 class="section__title">WE DON'T DO<br/>COMFORTABLE.</h2>
+        <p class="why__body">
+          Most gyms want you to feel good about showing up. We want you to feel different when you leave. Sweat Box is built around one idea: consistent discomfort creates lasting change.
+        </p>
+        <div class="why__pillars">
+          <div class="why__pillar">
+            <span class="pillar__icon">🏆</span>
+            <div>
+              <strong>Coach-led, always</strong>
+              <p>No wandering the floor alone. Every session has a certified trainer present.</p>
+            </div>
+          </div>
+          <div class="why__pillar">
+            <span class="pillar__icon">📊</span>
+            <div>
+              <strong>Progress tracked</strong>
+              <p>Monthly assessments keep your programming aligned with your goals.</p>
+            </div>
+          </div>
+          <div class="why__pillar">
+            <span class="pillar__icon">🤝</span>
+            <div>
+              <strong>Community-first</strong>
+              <p>The people here will push you harder than any playlist ever could.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why__visual">
+        <div class="why__big-number">
+          <span>6</span>
+          <p>years forging<br/>athletes</p>
+        </div>
+        <div class="why__sub-stat">
+          <strong>94%</strong>
+          <span>member retention rate</span>
+        </div>
+        <div class="why__sub-stat">
+          <strong>4.9★</strong>
+          <span>average class rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TRAINERS ─────────────────────────────────────── -->
+  <!-- ─── GALLERY ──────────────────────────────────────── -->
+  <section class="section gallery" id="trainers">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">gallery</p>
+        <h2 class="section__title">Home Sweeet Home</h2>
+      </div>
+      <div class="bounceCardsContainer" id="bounceCards">
+        <div class="bc-card bc-card-0" style="transform: rotate(5deg) translate(-180px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576346/life_line_gym_1_pp2umo.jpg" alt="Gym 1" />
+        </div>
+        <div class="bc-card bc-card-1" style="transform: rotate(-3deg) translate(-100px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576346/life_line_gym_2_tctixh.jpg" alt="Gym 2" />
+        </div>
+        <div class="bc-card bc-card-2" style="transform: rotate(4deg) translate(-30px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576344/life_line_gym_3_p9sp7w.jpg" alt="Gym 3" />
+        </div>
+        <div class="bc-card bc-card-3" style="transform: rotate(-4deg) translate(40px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576345/life_line_gym_4_fflgzi.jpg" alt="Gym 4" />
+        </div>
+        <div class="bc-card bc-card-4" style="transform: rotate(3deg) translate(110px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576345/life_line_gym_5_zusbhu.jpg" alt="Gym 5" />
+        </div>
+        <div class="bc-card bc-card-5" style="transform: rotate(-5deg) translate(185px)">
+          <img class="bc-image" src="https://res.cloudinary.com/dhoymhers/image/upload/v1782576347/life_line_gym_6_q2jce3.jpg" alt="Gym 6" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MEMBERSHIP ───────────────────────────────────── -->
+  <section class="section membership" id="membership">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Pricing</p>
+        <h2 class="section__title">MEMBERSHIP</h2>
+      </div>
+
+      <div class="cards-grid cards-grid--3">
+
+        <div class="card pricing-card">
+          <p class="pricing-card__tier">Drop-In</p>
+          <div class="pricing-card__price">
+            <span class="price__amount">$20</span>
+            <span class="price__period">/ session</span>
+          </div>
+          <p class="pricing-card__desc">Try before you commit. Walk in, work hard, walk out.</p>
+          <ul class="pricing-card__features">
+            <li>✓ Single class access</li>
+            <li>✓ All program types</li>
+            <li>✓ Locker access</li>
+            <li class="dim">✗ Priority booking</li>
+            <li class="dim">✗ Monthly assessment</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost btn--full">Get Started</a>
+        </div>
+
+        <div class="card pricing-card pricing-card--featured">
+          <div class="pricing-card__badge">Best Value</div>
+          <p class="pricing-card__tier">Unlimited</p>
+          <div class="pricing-card__price">
+            <span class="price__amount">$89</span>
+            <span class="price__period">/ month</span>
+          </div>
+          <p class="pricing-card__desc">Train as much as you want. Most of our members are here.</p>
+          <ul class="pricing-card__features">
+            <li>✓ Unlimited classes</li>
+            <li>✓ All program types</li>
+            <li>✓ Locker + towel</li>
+            <li>✓ Priority booking</li>
+            <li>✓ Monthly assessment</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Join Now</a>
+        </div>
+
+        <div class="card pricing-card">
+          <p class="pricing-card__tier">Elite</p>
+          <div class="pricing-card__price">
+            <span class="price__amount">$149</span>
+            <span class="price__period">/ month</span>
+          </div>
+          <p class="pricing-card__desc">For the ones who want more. Personal programming, personal attention.</p>
+          <ul class="pricing-card__features">
+            <li>✓ Unlimited classes</li>
+            <li>✓ 2× PT sessions/mo</li>
+            <li>✓ Custom program</li>
+            <li>✓ Nutrition consult</li>
+            <li>✓ VIP booking</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost btn--full">Get Started</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─────────────────────────────────── -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__eyebrow">Member Stories</p>
+        <h2 class="section__title">REAL RESULTS.</h2>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card testimonial-card">
+          <p class="testimonial-card__quote">"I've tried four gyms in this city. Sweat Box is the only one that made me feel like I was actually being coached, not just supervised."</p>
+          <div class="testimonial-card__author">
+            <div class="author__avatar" data-initials="AL"></div>
+            <div>
+              <strong>Aisha L.</strong>
+              <span>Member since 2022</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card testimonial-card--featured">
+          <p class="testimonial-card__quote">"Lost 18kg in 6 months. But the weight was just a byproduct — I came for the community and stayed because I became a different person."</p>
+          <div class="testimonial-card__author">
+            <div class="author__avatar" data-initials="TN"></div>
+            <div>
+              <strong>Tom N.</strong>
+              <span>Member since 2021</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card testimonial-card">
+          <p class="testimonial-card__quote">"Jade's boxing class destroyed me on day one. By week four I was waking up early just to get in before work. That's Sweat Box."</p>
+          <div class="testimonial-card__author">
+            <div class="author__avatar" data-initials="PR"></div>
+            <div>
+              <strong>Priya R.</strong>
+              <span>Member since 2023</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ──────────────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <div class="contact__info">
+        <p class="section__eyebrow">Find Us</p>
+        <h2 class="section__title">LET'S<br/>TALK.</h2>
+        <div class="contact__details">
+          <div class="contact__item">
+            <span class="contact__icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>142 Iron St, Downtown District</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__icon">🕐</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon–Fri: 5AM – 10PM<br/>Sat–Sun: 7AM – 8PM</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__icon">📞</span>
+            <div>
+              <strong>Call Us</strong>
+              <p>+1 (555) 942-7800</p>
+            </div>
+          </div>
+          <div class="contact__item">
+            <span class="contact__icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@lifelinefitness.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact__form-wrap">
+        <div class="card contact__card">
+          <h3>Book a Free Trial</h3>
+          <p>First session on us. No commitment.</p>
+          <div class="form">
+            <div class="form__group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="you@email.com" />
+            </div>
+            <div class="form__group">
+              <label for="program">Interested In</label>
+              <select id="program">
+                <option value="">Select a program</option>
+                <option>Boxing</option>
+                <option>HIIT</option>
+                <option>Strength</option>
+                <option>Cycling</option>
+                <option>CrossFit</option>
+                <option>Recovery Yoga</option>
+              </select>
+            </div>
+            <button class="btn btn--primary btn--full" id="submitBtn">Claim My Free Trial</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ───────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="nav__logo">Life<span>Line</span></a>
+        <p>Train hard. No excuses.<br/>Downtown's hardest gym since 2019.</p>
+        <div class="footer__socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TK</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <div class="footer__links">
+        <div class="footer__col">
+          <strong>Programs</strong>
+          <a href="#programs">Boxing</a>
+          <a href="#programs">HIIT</a>
+          <a href="#programs">Strength</a>
+          <a href="#programs">Cycling</a>
+          <a href="#programs">CrossFit</a>
+          <a href="#programs">Yoga</a>
+        </div>
+        <div class="footer__col">
+          <strong>Studio</strong>
+          <a href="#trainers">Trainers</a>
+          <a href="#membership">Membership</a>
+          <a href="#testimonials">Stories</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Life Line. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
